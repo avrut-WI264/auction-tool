@@ -9,28 +9,12 @@ const LandingPage = () => {
 
   const cities = [
     {
-      name: 'Bangalore',
-      key: 'bangalore',
-      code: 'BLR',
-      accent: '#00f0ff', // Cyan
-      stadium: 'Kanteerava Indoor Stadium',
-      desc: 'Silicon Valley Smashers Hub'
-    },
-    {
       name: 'Mumbai',
       key: 'mumbai',
       code: 'BOM',
       accent: '#d4fc34', // Neon Green
       stadium: 'D.Y. Patil Badminton Arena',
       desc: 'City of Dreams Badminton Hub'
-    },
-    {
-      name: 'Pune',
-      key: 'pune',
-      code: 'PNQ',
-      accent: '#8b5cf6', // Purple
-      stadium: 'Shiv Chhatrapati Sports Complex',
-      desc: 'Cultural Capital Court Kings'
     }
   ];
 
